@@ -49,5 +49,8 @@
     "exec",
     "execute",
     "spawn"
-  ]
+  ],
+  "overrides": {
+    "color-convert": "npm:@unabandoned/color-convert@^3.3.0"
+  }
 }
